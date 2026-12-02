@@ -53,7 +53,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 
 -   [IEEE Behavioural and Social Computing (BESC) 2026 Rising Star Award](https://besc-conf.org/2026/rising_stars)
 
-<img src="img/BESC-2026-RisingStar-BaoHWS.jpg" width="1300" height="900" style="max-width: 100%; height: auto;" />
+![](img/BESC-2026-RisingStar-BaoHWS.jpg)
 
 ------------------------------------------------------------------------
 
