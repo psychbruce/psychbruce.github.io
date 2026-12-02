@@ -85,6 +85,10 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 
 ### Journal Articles in English:
 
+13.  **Bao, H. W. S.**<sup>\*</sup>, Long, Y.<sup>\*</sup>, & <u>Li, R.</u> (**2027**). The BIAS map of 264 global cultural groups across English and Chinese discourse. _**American Psychologist**_. <https://doi.org/10.1037/amp0001847>\
+(IF<sub>2025</sub> = 6.6, SSCI Q1)\
+> **Abstract**: How are global cultural groups viewed? The Stereotype Content Model (SCM) and the Behaviors from Intergroup Affect and Stereotypes (BIAS) map, together, theorize on how stereotypes predict intergroup emotions and behavioral intentions. However, existing research relied on how laypeople believe most people in a society may view a group. New methods in natural language processing now allow for large-scale testing of intergroup bias directly at the societal level. Here, using the Fill-Mask Association Test (FMAT), with 64 BERT language models pretrained on billions of words in English and Chinese discourse, we reveal collective representations of bias—stereotypes, intergroup emotions, and behavioral intentions—toward 264 global cultural groups (ethnic, national, and regional groups). Theoretically, the results fit the SCM/BIAS map theory well in both languages, supporting its core hypotheses and global generalizability. People admire warm-and-competent groups, thus being more willing to help and cooperate with them. Moreover, global bias representations differed by text data source. Biases were more positive, polarized (extreme), and divergent (with larger variance) in public discourse (e.g., Tweets, news articles) than in official (e.g., Wikipedia, books) or academic discourse (e.g., PubMed abstracts), suggesting attitude polarization in public social media. Our findings contribute to a global collective perspective on intergroup bias, with further implications for intergroup conflict management in global governance.
+
 12.  **Bao, H. W. S.**<sup>\*</sup>, <u>Ma, L.</u>, & Wang, Z. (**2026**). Economic inequality in history: Perceived and objective changes align but diverge from public attention. _**Journal of Pacific Rim Psychology**, 20_, Article 18344909261444110. <https://doi.org/10.1177/18344909261444110>\
 🔥 [Download PDF](https://journals.sagepub.com/doi/pdf/10.1177/18344909261444110)\
 (IF<sub>2025</sub> = 3.3, SSCI Q1)\
@@ -232,9 +236,9 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   *Nature Human Behaviour* (2)
 -   *Nature Communications* (1)
 -   *Psychological Science* (1)
--   *Acta Psychologica* (1); *AI and Ethics* (1); *Applied Psychology* (1); *Behavior Research Methods* (2); *British Journal of Social Psychology* (1); *Canadian Studies in Population* (1); *Communications Psychology* (1); *Current Research in Ecological and Social Psychology* (1); *Frontiers in Education* (1); *Frontiers in Psychology* (1); *F1000Research* (3); *Humanities and Social Sciences Communications* (1); *Journal of Cross-Cultural Psychology* (1); *Journal of Pacific Rim Psychology* (2); *Organization Science* (1); *PeerJ Computer Science* (1); *Personnel Review* (1); *PsyCh Journal* (1); *Self and Identity* (1); *Social Psychology* (1); *Social Science Research* (1)
--   心理学报 *Acta Psychologica Sinica* (28)
--   心理科学 *Journal of Psychological Science* (23)
+-   *Acta Psychologica* (1); *AI and Ethics* (1); *Applied Psychology* (1); *Behavior Research Methods* (2); *British Journal of Social Psychology* (1); *Canadian Studies in Population* (1); *Communications Psychology* (1); *Current Research in Ecological and Social Psychology* (1); *Evolutionary Human Sciences* (1); *Frontiers in Education* (1); *Frontiers in Psychology* (1); *F1000Research* (3); *Humanities and Social Sciences Communications* (1); *Journal of Cross-Cultural Psychology* (1); *Journal of Pacific Rim Psychology* (2); *Organization Science* (1); *PeerJ Computer Science* (1); *Personnel Review* (1); *PsyCh Journal* (1); *Self and Identity* (1); *Social Psychology* (1); *Social Science Research* (1)
+-   心理学报 *Acta Psychologica Sinica* (29)
+-   心理科学 *Journal of Psychological Science* (24)
 -   心理科学进展 *Advances in Psychological Science* (4)
 -   心理技术与应用 *Psychology: Techniques and Applications* (10)
 -   心理学通讯 *Psychological Communications* (17)
