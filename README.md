@@ -1,8 +1,14 @@
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
-Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Normal University (ECNU), studying _**Computational Linguistic Social Psychology**_, with a focus on how stereotypes and intergroup bias are semantically represented as conditional probabilities in natural language. He has developed new methods (e.g., [FMAT](https://fmat.baohws.com)) and tools (e.g., [bruceR](https://brucer.baohws.com), [PsychWordVec](https://psychwordvec.baohws.com)) for psychological science, as well as an [R Course Open Tutorial (in Chinese)](https://baohws.com/RCourse/).
+**<u>Bio</u>**
 
-------------------------------------------------------------------------
+Dr. Bao, Han Wu Shuang 包寒吴霜 (Bruce) is an Assistant Professor of Psychology at East China Normal University (ECNU). After receiving his PhD from the Chinese Academy of Sciences in 2022, he worked as a Postdoctoral Research Associate (2022~2024) at the University of Manchester, where he started an interdisciplinary journey toward _**Computational Linguistic Social Psychology**_. His research now focuses on using natural language processing (NLP) and computational linguistic methods to understand human psychology, society, and culture, with a focus on how stereotypes and intergroup bias are *probabilistically* represented as semantic propositions in natural language. He proposed a new computational linguistic paradigm for social psychology—the _**Fill-Mask Association Test**_ (FMAT; [Bao, 2024](https://doi.org/10.1037/pspa0000396)), which can measure collective propositional representations of attitudes, biases, and stereotypes at the societal level. His research articles were published in leading journals: *Journal of Personality and Social Psychology* (JPSP), *American Psychologist*, *British Journal of Social Psychology*, *Advanced Science*, and *China Quarterly*. Meanwhile, he developed five R packages (published on CRAN) for social computing and general data analysis: [bruceR](https://brucer.baohws.com), [ChineseNames](https://chinesenames.baohws.com), [PsychWordVec](https://psychwordvec.baohws.com), [FMAT](https://fmat.baohws.com), and [DPI](https://dpi.baohws.com), together having achieved over 210k downloads and uses worldwide. He also developed an [R Course Open Tutorial](https://baohws.com/RCourse/) (in Chinese). Dr. Bao now serves as a Youth Editorial Board Member of *PsyCh Journal* (2026~2028) and has served as a reviewer for *Nature*, *Nature Human Behaviour*, *Nature Communications*, and 30+ other journals.
+
+**<u>News</u>**
+
+-   2026-12-02: Our paper is accepted for publication in *American Psychologist*! It tests how 264 global cultural groups are viewed in English and Chinese discourse, with evidence from the FMAT largely supporting the SCM/BIAS map theory.
+
+-----------------------------------------------------------------
 
 ## Academic Position
 
@@ -19,7 +25,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 **The University of Manchester**, [Manchester China Institute](https://www.mci.manchester.ac.uk/)\
 曼彻斯特大学 · 曼彻斯特中国研究院 (博士后研究员)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Education
 
@@ -33,7 +39,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 **Beijing Normal University**, [Faculty of Psychology](https://psych.bnu.edu.cn/)\
 北京师范大学 · 心理学部 (理学学士)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Research Interests
 
@@ -47,7 +53,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
         -   Name-based bias
         -   Historical bias
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Awards
 
@@ -55,7 +61,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 
 ![](img/BESC-2026-RisingStar-BaoHWS.jpg)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Grants
 
@@ -64,7 +70,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   上海市晨光计划项目 Shanghai Chenguang Programme (24CGA28)\
 (Shanghai Municipal Commission of Education; Shanghai Education Development Foundation)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Teaching
 
@@ -77,7 +83,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 
 -   高级心理统计 (Advanced Statistics for Psychology)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Publications
 
@@ -178,7 +184,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   **Bao, H. W. S.**, & Cai, H.<sup>\*</sup> (**2021, March 4**). Improve the reliability of psychological research on names. ***Chinese Social Sciences Today***. <http://sscp.cssn.cn/xkpd/xlx/202103/t20210304_5315368.html>\
     [**包寒吴霜**, 蔡华俭<sup>\*</sup>. (**2021-03-04**). 提高姓名心理学研究的可靠程度. ***中国社会科学报***, 2118.]
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Expertise
 
@@ -196,14 +202,14 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   **R** (proficient)
     -   Data analysis and visualization using R
     -   R packages developed independently:\
-        [![](https://img.shields.io/badge/R_package-bruceR-purple)](https://brucer.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/bruceR?color=blue)](https://CRAN.R-project.org/package=bruceR) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/bruceR)](https://CRAN.R-project.org/package=bruceR)\
-        [![](https://img.shields.io/badge/R_package-ChineseNames-purple)](https://chinesenames.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/ChineseNames?color=blue)](https://CRAN.R-project.org/package=ChineseNames) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/ChineseNames)](https://CRAN.R-project.org/package=ChineseNames)\
-        [![](https://img.shields.io/badge/R_package-PsychWordVec-purple)](https://psychwordvec.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/PsychWordVec?color=blue)](https://CRAN.R-project.org/package=PsychWordVec) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/PsychWordVec)](https://CRAN.R-project.org/package=PsychWordVec)\
-        [![](https://img.shields.io/badge/R_package-FMAT-purple)](https://fmat.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/FMAT?color=blue)](https://CRAN.R-project.org/package=FMAT) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/FMAT)](https://CRAN.R-project.org/package=FMAT)\
-        [![](https://img.shields.io/badge/R_package-DPI-purple)](https://dpi.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/DPI?color=blue)](https://CRAN.R-project.org/package=DPI) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/DPI)](https://CRAN.R-project.org/package=DPI)\
-        [![](https://img.shields.io/badge/R_package-NgramTools-purple)](https://github.com/psychbruce/NgramTools) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/NgramTools?label=GitHub&color=blue)](https://github.com/psychbruce/NgramTools)\
-        [![](https://img.shields.io/badge/R_package-drawMap-purple)](https://github.com/psychbruce/drawMap) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/drawMap?label=GitHub&color=blue)](https://github.com/psychbruce/drawMap)\
-        [![](https://img.shields.io/badge/Tutorial-R_Course_Tutorial_(in_Chinese)-purple)](https://baohws.com/RCourse/)
+        [![](https://img.shields.io/badge/R_package-bruceR-purple)](https://brucer.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/bruceR?color=blue)](https://CRAN.R-project.org/package=bruceR) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/bruceR)](https://CRAN.R-project.org/package=bruceR) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/bruceR?style=social)](https://github.com/psychbruce/bruceR)\
+        [![](https://img.shields.io/badge/R_package-ChineseNames-purple)](https://chinesenames.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/ChineseNames?color=blue)](https://CRAN.R-project.org/package=ChineseNames) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/ChineseNames)](https://CRAN.R-project.org/package=ChineseNames) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/ChineseNames?style=social)](https://github.com/psychbruce/ChineseNames)\
+        [![](https://img.shields.io/badge/R_package-PsychWordVec-purple)](https://psychwordvec.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/PsychWordVec?color=blue)](https://CRAN.R-project.org/package=PsychWordVec) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/PsychWordVec)](https://CRAN.R-project.org/package=PsychWordVec) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/PsychWordVec?style=social)](https://github.com/psychbruce/PsychWordVec)\
+        [![](https://img.shields.io/badge/R_package-FMAT-purple)](https://fmat.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/FMAT?color=blue)](https://CRAN.R-project.org/package=FMAT) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/FMAT)](https://CRAN.R-project.org/package=FMAT) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/FMAT?style=social)](https://github.com/psychbruce/FMAT)\
+        [![](https://img.shields.io/badge/R_package-DPI-purple)](https://dpi.baohws.com) [![CRAN-Version](https://www.r-pkg.org/badges/version/DPI?color=blue)](https://CRAN.R-project.org/package=DPI) [![CRAN-Downloads](https://cranlogs.r-pkg.org/badges/grand-total/DPI)](https://CRAN.R-project.org/package=DPI) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/DPI?style=social)](https://github.com/psychbruce/DPI)\
+        [![](https://img.shields.io/badge/R_package-drawMap-purple)](https://github.com/psychbruce/drawMap) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/drawMap?label=GitHub&color=blue)](https://github.com/psychbruce/drawMap) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/drawMap?style=social)](https://github.com/psychbruce/drawMap)\
+        [![](https://img.shields.io/badge/R_package-NgramTools-purple)](https://github.com/psychbruce/NgramTools) [![GitHub-Version](https://img.shields.io/github/r-package/v/psychbruce/NgramTools?label=GitHub&color=blue)](https://github.com/psychbruce/NgramTools) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/NgramTools?style=social)](https://github.com/psychbruce/NgramTools)\
+        [![](https://img.shields.io/badge/Tutorial-R_Course_Tutorial_(in_Chinese)-purple)](https://baohws.com/RCourse/) [![GitHub-Stars](https://img.shields.io/github/stars/psychbruce/RCourse?style=social)](https://github.com/psychbruce/RCourse)
 -   **Python** (proficient)
     -   Web crawling, big data collection and processing
     -   Have crawled 20+ websites for data collection in research
@@ -221,7 +227,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
         -   Word (Expert-Level)
         -   PowerPoint (Specialist-Level)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Service
 
@@ -252,7 +258,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
     -   [Judging Panel Member](https://mp.weixin.qq.com/s/dyKeDrk02sewenIjq3vi7g) of the CAAI-BDSC 2023 Social Computing Innovation Contest
 -   Shanghai Psychological Society: *Psychology + Artificial Intelligence*
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Supervised Students
 
@@ -261,7 +267,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   2026: LIU Ruizi, MENG Yueyang
 -   2025: LI Ruijie, MA Liwei, SHEN Weiyi, TENG Jingyi
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Invited Talks
 
@@ -343,7 +349,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   Link: [增强心理学研究的可重复性工作坊：方法与实践](http://nacp2019.psysoc.org.cn/a21.html)
 -   Materials: [HLM_Workshop01_NACP-2019](https://github.com/psychbruce/stats/tree/master/HLM_Workshop01_NACP-2019)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Selected Blog Articles
 
@@ -368,7 +374,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 -   [熟练使用办公软件——你是认真的吗？](https://zhuanlan.zhihu.com/p/158356693)
 -   [「词嵌入」怎么会从我嘴巴说出？](https://zhuanlan.zhihu.com/p/437512469)
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Hobbies
 
@@ -380,7 +386,7 @@ Dr. Bao (包寒吴霜) is an Assistant Professor of Psychology at East China Nor
 🥋 Tae-Kwon-Do (Level: 2nd *Dan* black belt)\
 🎹 Piano
 
-------------------------------------------------------------------------
+-----------------------------------------------------------------
 
 ## Hometowns
 
